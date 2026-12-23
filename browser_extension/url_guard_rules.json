@@ -1,0 +1,17 @@
+[
+  {
+    "id": 9001,
+    "priority": 200,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "regexFilter": "^https?://[^/]+/.*(%3c|<)[ ]*script",
+      "isUrlFilterCaseSensitive": false,
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame"
+      ]
+    }
+  }
+]

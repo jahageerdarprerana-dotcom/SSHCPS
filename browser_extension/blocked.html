@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSHCPS Security Protection</title>
+<link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+<main>
+<header>
+<div class="logo">SSHCPS</div>
+<div class="muted">Intelligent Cybersecurity Infrastructure</div>
+</header>
+
+<section class="warning">
+<div class="shield">&#9888;</div>
+<h1>Access Restricted</h1>
+<p>SSHCPS has prevented a potentially unsafe request.</p>
+</section>
+
+<section class="details">
+<div><span>Protected domain</span><strong id="domain">Checking...</strong></div>
+<div><span>Security engine</span><strong>SSHCPS Browser Guard</strong></div>
+<div><span>Response status</span><strong id="status">Checking policy</strong></div>
+<div><span>Recovery mode</span><strong>Automatic</strong></div>
+</section>
+
+<section class="recovery">
+<p>Remaining restriction time</p>
+<div id="timer">--:--</div>
+<progress id="progress" max="120" value="0"></progress>
+<p id="message">Checking security policy...</p>
+<button id="continue" disabled>Return to safe website</button>
+</section>
+
+<footer>
+SELF-X-Based Secure Human-Cyber-Physical System
+</footer>
+</main>
+<script src="blocked.js"></script>
+</body>
+</html>

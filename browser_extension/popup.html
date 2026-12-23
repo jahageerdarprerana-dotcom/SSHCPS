@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <h2>SSHCPS Security Guard</h2>
+    <p>Browser Security Monitoring</p>
+
+    <label for="browser">Browser</label>
+    <select id="browser">
+        <option>Chrome</option>
+        <option>Opera GX</option>
+    </select>
+
+    <label for="apiKey">Connection key</label>
+    <input id="apiKey" type="password">
+
+    <label>
+        <input id="enabled" type="checkbox">
+        Enable monitoring
+    </label>
+
+    <button id="save">Save Settings</button>
+
+    <p id="status">Disconnected</p>
+    <p id="domain"></p>
+
+    <script src="popup.js"></script>
+</body>
+</html>

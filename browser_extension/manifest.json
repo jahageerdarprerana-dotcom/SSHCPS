@@ -1,0 +1,34 @@
+{
+    "manifest_version":  3,
+    "name":  "SSHCPS Browser Security Guard",
+    "version":  "1.6.0",
+    "description":  "SSHCPS live monitoring, security response and self-healing.",
+    "permissions":  [
+                        "webNavigation",
+                        "storage",
+                        "alarms",
+                        "declarativeNetRequest",
+                        "tabs",
+                        "webRequest",
+                        "declarativeNetRequestFeedback"
+                    ],
+    "host_permissions":  [
+                             "http://*/*",
+                             "https://*/*"
+                         ],
+    "background":  {
+                       "service_worker":  "background.js"
+                   },
+    "action":  {
+                   "default_popup":  "popup.html"
+               },
+    "declarative_net_request":  {
+                                    "rule_resources":  [
+                                                           {
+                                                               "id":  "sshcps_url_guard",
+                                                               "enabled":  true,
+                                                               "path":  "url_guard_rules.json"
+                                                           }
+                                                       ]
+                                }
+}

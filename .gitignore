@@ -1,0 +1,76 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials and encryption keys
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.secret
+secrets/
+credentials/
+
+# Databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.dump
+
+# Logs and backups
+*.log
+*.log.*
+*.bak
+*.bak.*
+backups/
+service_logs/
+
+# Archives and datasets
+*.zip
+*.tar.gz
+datasets/
+
+# Build files
+build/
+dist/
+*.exe
+node_modules/
+
+# Editor files
+.vscode/
+.idea/
+
+# Additional sensitive files
+*credentials*.txt
+*password*.txt
+*secret*.txt
+
+# Additional backups
+*.backup
+*.backup*
+*.bak_*
+backup_*/
+
+# Runtime files
+.startup.lock
+*.lock
+*.pid
+
+# Generated models
+models/
+
+# Local verification reports
+FINAL_VERIFICATION.json
+
+# Unused CSIC experimental modules
+csic_*.py
+integrate_csic_dashboard.py
+optimize_csic_model.py
+test_csic_model.py
+train_csic_model.py
