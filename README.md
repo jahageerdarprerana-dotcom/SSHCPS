@@ -77,3 +77,19 @@ Demo application: http://localhost/
 ## Important Scope
 
 This is a local proof-of-concept implementation, not a production security gateway. Packet visibility depends on the monitored interfaces. Automated IP blocking is restricted to globally routable addresses; local and private addresses are excluded. The demo login endpoint is not a production authentication system.
+## Project Team
+
+- Lalithesh N
+- Tanuja L
+- Prerana H J
+- B Tejas Varun
+
+### Project Guides
+
+- Dr. Jai Singh W.
+- Ms. Rakshitha
+
+### Institution
+
+School of Computer Science and Applications
+S-VYASA Deemed to be University
